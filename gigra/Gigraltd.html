@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gigra Companies Ltd.</title>
+    <style>
+      :root {
+        --primary: #1a5f7a;
+        --secondary: #159895;
+        --accent: #d68793;
+        --light: #f8f9fa;
+        --dark: #2c3333;
+      }
+
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        line-height: 1.6;
+        background-color: var(--light);
+        color: var(--dark);
+      }
+
+      /* Navigation */
+      nav {
+        background: rgb(230, 130, 147);
+        padding: 1rem;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: space-around;
+        align-items: left;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: wavy;
+        font-weight: bold;
+        transition: color 0.4s;
+      }
+
+      nav a:hover {
+        color: black;
+      }
+      nav a.active {
+        background: rgba(235, 69, 95, 0.18);
+        color: white;
+        padding: 0.4rem 0.8rem;
+        border-radius: 8px;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient( rgba(76, 115, 131, 0.9), rgba(21, 152, 149, 0.9));
+        background-size: cover;
+        background-position: center;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 2rem;
+      }
+
+      /* Grid Layout */
+      .services-display {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .card {
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        border-top: 5px solid var(--secondary);
+        transition: transform 0.3s;
+      }
+
+      .card:hover {
+        transform: translateX(20px);
+        color: #f8f9fa;
+      }
+
+      .card h3 {
+        color: var(--primary);
+        border-bottom: 2px solid var(--light);
+        padding-bottom: 10px;
+      }
+
+      footer {
+        background: var(--dark);
+        color: rgb(194, 106, 106);
+        text-align: center;
+        padding: 3rem 0;
+        margin-top: 3rem;
+      }
+
+      .btn {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 30px;
+        margin-top: 15px;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="banking.html">BANKING & LOANS</a>
+      <a href="logistics.html">IMPORT & EXPORT</a>
+      <a href="cyber.html">TECH & DEVELOPMENT</a>
+      <a href="counseling.html">MENTORSHIP AND COUNSELLING</a>
+    </nav>
+
+    <section class="hero">
+      <h1>GIGRA COMPANIES LTD</h1>
+      <p>A Multi-Sector Enterprise Dedicated to Growth and Excellence</p>
+      <p>Quality is our life style.</p>
+    </section>
+
+    <div class="container">
+      <h2 style="text-align: center">Our Specialized Divisions</h2>
+
+      <div class="services-display">
+        <!-- Finance -->
+        <div class="card">
+          <h3>Banking & Loans</h3>
+          <p>
+            Tailored financial solutions including personal loans, business
+            credit, and secure savings management.
+          </p>
+          <a href="banking.html" class="btn">Learn More</a>
+        </div>
+
+        <!-- Logistics -->
+        <div class="card">
+          <h3>Import & Export</h3>
+          <p>
+            Global trade facilitation, customs clearing, and international
+            freight forwarding services.
+          </p>
+          <a href="logistics.html" class="btn">Explore Logistics</a>
+        </div>
+
+        <!-- Education & Cyber -->
+        <div class="card">
+          <h3>Cyber & Computer Lessons</h3>
+          <p>
+            Professional ICT training, digital literacy classes, and secure
+            internet café services.
+          </p>
+          <a href="cyber.html" class="btn">View Classes</a>
+        </div>
+
+        <!-- Tech Development -->
+        <div class="card">
+          <h3>Software Development</h3>
+          <p>
+            Custom Web Design and high-performance Android App development for
+            your business.
+          </p>
+          <a href="cyber.html" class="btn">Get a Quote</a>
+        </div>
+
+        <!-- Wellness -->
+        <div class="card">
+          <h3>Counselling & Mentorship</h3>
+          <p>
+            Professional guidance, psychological support, and career mentorship
+            programs.
+          </p>
+          <a href="counseling.html" class="btn">Book Session</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        <caption>
+          Gigra Companies Ltd.
+        </caption>
+      </p>
+      <p><small> The future through diversified expertise. </small></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gigra Companies Ltd.</title>
+    <style>
+      :root {
+        --primary: #1a5f7a;
+        --secondary: #159895;
+        --accent: #eb455f;
+        --light: #f8f9fa;
+        --dark: #2c3333;
+      }
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        line-height: 1.6;
+        color: var(--dark);
+        background: var(--light);
+      }
+      nav {
+        background: rgb(230, 130, 147);
+        padding: 1rem;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: space-around;
+        align-items: left;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.95rem;
+      }
+      nav a:hover {
+        color: black;
+      }
+      nav a.active {
+        background: rgba(47, 176, 250, 0.897);
+        color: white;
+        padding: 0.4rem 0.8rem;
+        border-radius: 8px;
+      }
+      .hero {
+         background: linear-gradient( rgba(76, 115, 131, 0.9), rgba(21, 152, 149, 0.9));
+        background-size: cover;
+        background-position: center;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+      .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 2rem;
+      }
+      .grid {
+        display: grid;
+        gap: 1.8rem;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      }
+      .card {
+        background: white;
+        padding: 1.8rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        border-top: 5px solid var(--secondary);
+      }
+      .card h3 {
+        margin-top: 0;
+        color: var(--primary);
+      }
+      .btn {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        text-decoration: none;
+        padding: 0.9rem 1.5rem;
+        border-radius: 999px;
+        margin-top: 1rem;
+      }
+      footer {
+        background: var(--dark);
+        color: #d8d8d8;
+        text-align: center;
+        padding: 2.5rem 1rem;
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="active">HOME</a>
+      <a href="banking.html">BANKING & LOANS</a>
+      <a href="logistics.html">IMPORT & EXPORT</a>
+      <a href="cyber.html">TECH & DEVELOPMENT</a>
+      <a href="counseling.html">MENTORSHIP AND COUNSELLING</a>
+    </nav>
+    <section class="hero">
+      <h1>Welcome to Gigra Companies Ltd.</h1>
+      <p>Supporting local growth through finance, trade, technology, and personal development.</p>
+    </section>
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Banking & Loans</h3>
+          <p>Flexible loans, savings, and credit solutions for families and small businesses.</p>
+          <a class="btn" href="banking.html">Learn More</a>
+        </div>
+        <div class="card">
+          <h3>Import & Export</h3>
+          <p>Trade facilitation, customs clearance, and international delivery services.</p>
+          <a class="btn" href="logistics.html">Explore Now</a>
+        </div>
+        <div class="card">
+          <h3>Cyber & Computer</h3>
+          <p>ICT training, desktop support, and digital literacy services for all ages.</p>
+          <a class="btn" href="cyber.html">View Programs</a>
+        </div>
+        <div class="card">
+          <h3>Web & Android</h3>
+          <p>Custom application development and website solutions for growing businesses.</p>
+          <a class="btn" href="cyber.html">Start a Project</a>
+        </div>
+        <div class="card">
+          <h3>Mentorship & Counselling</h3>
+          <p>Career guidance, personal coaching, and psychological support for your next step.</p>
+          <a class="btn" href="counseling.html">Book a Session</a>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <p>Gigra Companies Ltd. — Building brighter futures across Uganda.</p>
+    </footer>
+  </body>
+</html>
